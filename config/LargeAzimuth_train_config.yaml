@@ -1,0 +1,14 @@
+N : [3.0, 5.0]
+max_steps : 7500
+
+initial_h_ac : [3000.0, 9000.0]
+initial_v_ac : 500.0
+initial_roll : 0.0
+initial_pitch : 0.0
+initial_heading : [0.0, 360.0]
+
+initial_v_ms : [800.0, 1400.0]
+initial_d_ms : [5000.0, 12000.0]
+initial_azimuth : [-180.0, -30.0, 30.0, 180.0]
+initial_elevation : [-15.0, 15.0]
+max_overload : [392.4, 490.5]
